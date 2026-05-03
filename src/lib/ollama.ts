@@ -11,7 +11,7 @@ interface OllamaResponse {
  */
 export async function generate(
   prompt: string,
-  model = "llama3.2"
+  model = "qwen2.5-coder:7b"
 ): Promise<string> {
   const res = await fetch(`${OLLAMA_BASE}/api/generate`, {
     method: "POST",
@@ -36,7 +36,7 @@ export async function generate(
  */
 export async function chat(
   messages: { role: string; content: string }[],
-  model = "llama3.2"
+  model = "qwen2.5-coder:7b"
 ): Promise<string> {
   const res = await fetch(`${OLLAMA_BASE}/api/chat`, {
     method: "POST",

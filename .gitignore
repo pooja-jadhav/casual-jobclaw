@@ -41,6 +41,16 @@ yarn-error.log*
 /data/
 clawInstallNotes/
 
+# Personal credentials & secrets — NEVER commit
+# Anything tool-specific (Google OAuth, LinkedIn cookies, API tokens, etc.)
+# must live under personal/ so it stays out of the public repo.
+/personal/
+*client_secret*.json
+*credentials*.json
+*token*.json
+*.key
+*.pem
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
